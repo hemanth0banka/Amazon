@@ -81,6 +81,7 @@ A useful starting point is `services/OrderService.java`, followed by `services/I
 4. Strengthen order-state validation and error handling.
 5. Add concurrency and transaction tests around inventory reservation.
 
-## License
+## Documentation
 
-See [LICENSE](LICENSE).
+- [Architecture and design notes](docs/architecture.md)
+- [Interview guide](docs/interview-guide.md)
